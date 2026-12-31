@@ -7,7 +7,7 @@
 <meta name="description" content="Download the Slipstream playtest for Windows.">
 <meta property="og:title" content="Slipstream playtest">
 <meta property="og:description" content="Download for Windows. It keeps itself up to date.">
-<meta property="og:image" content="https://hamishkhill-tech.github.io/slipstream/art.jpg">
+<meta property="og:image" content="https://hamishkhill-tech.github.io/slipstream/art.jpg?v=skiff">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
 <style>
@@ -15,7 +15,7 @@
 @font-face{font-family:Open;src:url(OpenSans-Text.ttf);font-display:swap}
 *{box-sizing:border-box;margin:0}
 body{min-height:100vh;display:flex;align-items:center;color:#fff6e4;font:17px/1.55 Open,"Segoe UI",sans-serif;background:#0f1b2d;
-background-image:linear-gradient(90deg,#0f1b2df0 0%,#0f1b2dc4 34%,#0f1b2d00 62%),url(art.jpg);background-size:cover;background-position:70% 20%}
+background-image:linear-gradient(90deg,#0f1b2df0 0%,#0f1b2dc4 34%,#0f1b2d00 62%),url(art.jpg?v=skiff);background-size:cover;background-position:70% 20%}
 main{width:min(30rem,100%);padding:3rem 1.5rem;margin-left:clamp(0rem,6vw,7rem)}
 h1{font:400 clamp(3.6rem,9vw,6rem)/1.1 Anton,Impact,sans-serif}
 p{margin:.6rem 0 1.6rem}
@@ -23,16 +23,21 @@ a.get{display:inline-block;padding:.75rem 2.2rem;border-radius:8px;background:#f
 a.get:hover{background:#ffd067}a.get:focus-visible{outline:3px solid #fff6e4;outline-offset:3px}
 ol{margin:1.8rem 0 0;padding-left:1.3rem}li{margin:.45rem 0;padding-left:.3rem}
 b{color:#ffb92e;font-weight:400}
-@media(max-width:760px){body{align-items:flex-end;background-image:linear-gradient(0deg,#0f1b2d 45%,#0f1b2d99 68%,#0f1b2d00),url(art.jpg);background-size:auto,auto 62vh;background-repeat:no-repeat;background-position:0 0,72% 0}main{padding-top:36vh}}
+@media(max-width:760px){body{align-items:flex-end;background-image:linear-gradient(0deg,#0f1b2d 45%,#0f1b2d99 68%,#0f1b2d00),url(art.jpg?v=skiff);background-size:auto,auto 62vh;background-repeat:no-repeat;background-position:0 0,72% 0}main{padding-top:36vh}}
+
+body{align-items:flex-start;background:linear-gradient(0deg,#0f1b2d 0%,transparent 20%) top/100% 56.25vw no-repeat,url(art.jpg?v=skiff) top/100% auto no-repeat,#0f1b2d}
+main{margin-top:16vw;background:#0f1b2dee;padding:1.6rem 2rem 2rem;border-top:3px solid #ffb92e}
+h1{font-size:2rem}
+@media(max-width:760px){main{margin:53vw auto 0;padding:1.25rem}}
 </style>
 </head>
 <body>
 <main>
-<h1>SLIPSTREAM</h1>
-<p>Playtest for Windows. It installs the game and keeps it up to date.</p>
+<h1>SLIPSTREAM PLAYTEST</h1>
+<p>Play on Windows. The launcher installs Slipstream and keeps it up to date.</p>
 <a class="get" href="https://github.com/hamishkhill-tech/slipstream/releases/download/live/Slipstream.exe">DOWNLOAD</a>
 <ol>
-<li>Open <b>Slipstream.exe</b>. Windows may warn you, because the game is new and unsigned: press <b>More info</b>, then <b>Run anyway</b>.</li>
+<li>Open <b>Slipstream.exe</b>.</li>
 <li>Press <b>INSTALL</b>, then <b>PLAY</b>.</li>
 <li>Have <b>Steam</b> open to play online.</li>
 </ol>
